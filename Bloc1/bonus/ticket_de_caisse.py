@@ -4,7 +4,7 @@ quantite = int(input('Quantité :'))
 remise = int(input('Remise en % :'))
 
 total = quantite * prix
-remise = (total * 10) / 100 
+remise = (total * remise) / 100
 payer = total - remise
 
 print(f"{quantite} x {article}")

@@ -1,7 +1,7 @@
-monaine = int(input('Monnaie à rendre :'))
+monnaie = int(input('Monnaie à rendre :'))
 
-compte_billets_50 = monaine // 50
-rest = monaine % 50
+compte_billets_50 = monnaie // 50
+rest = monnaie % 50
 
 compte_billets_20 = rest // 20
 rest = rest % 20
@@ -16,7 +16,6 @@ compte_billets_2 = rest // 2
 rest = rest % 2
 
 compte_billets_1 = rest // 1
-restj = rest % 1
 
 
 print(f"Billets de 50 {compte_billets_50}")
